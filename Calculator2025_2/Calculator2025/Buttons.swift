@@ -1,4 +1,4 @@
-//
+//  ver 2
 //  Buttons.swift
 //  Calculator2025
 //  LUNG Cheung Kiu 22085219d
@@ -31,25 +31,25 @@ enum CalcuButton: String {
     case cos = "cos"
     case pi = "π" //option p for π
     case e = "e"
-    case A = "A" // 10
-    case B = "B" // 11
-    case C = "C" // 12
-    case D = "D" // 13
-    case E = "E" // 14
-    case F = "F" // 15
+    case A = "A"
+    case B = "B"
+    case C = "C"
+    case D = "D"
+    case E = "E"
+    case F = "F"
     case empty = ""
-    
+
     var buttonColor: Color {
         switch self {
         case .add, .subtract, .multiply, .divide, .equal:
             return .orange
-        case .clear, .negative, .percent, .sin, .cos, .pi, .e:
+        case .clear, .negative, .percent:
             return Color(.lightGray)
         default:
             return Color(UIColor(red: 55/255.0, green: 55/255.0, blue: 55/255.0, alpha: 1))
         }
     }
-    
+
     var isDigit: Bool {
         switch self {
         case .zero, .one, .two, .three, .four, .five, .six, .seven, .eight, .nine, .A, .B, .C, .D, .E, .F, .decimal:
